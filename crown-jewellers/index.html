@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crown Jewellers | Fine Gold, Diamond & Silver Jewellery in Patiala</title>
+  <meta name="description" content="Crown Jewellers — Patiala's trusted showroom for BIS Hallmarked 22K, 20K & 18K Gold, Certified Diamonds, Bridal Sets, and Pure Silver Jewellery in Old Bishan Nagar, Patiala." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #0A0806;
+      --bg-card: #14100C;
+      --bg-elevated: #1D1711;
+      --gold: #D4AF37;
+      --gold-light: #F3E5AB;
+      --gold-dark: #AA8220;
+      --text-primary: #F8F5EE;
+      --text-secondary: #B8AE9E;
+      --border-gold: rgba(212, 175, 55, 0.25);
+      --whatsapp: #25D366;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-primary);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .brand-font {
+      font-family: 'Cinzel', serif;
+      letter-spacing: 0.04em;
+    }
+
+    .serif-accent {
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    /* Live Rate Ticker */
+    .rate-ticker {
+      background: linear-gradient(90deg, #16110A 0%, #261D10 50%, #16110A 100%);
+      border-bottom: 1px solid var(--border-gold);
+      padding: 10px 20px;
+      font-size: 0.85rem;
+      color: var(--gold-light);
+    }
+
+    .rate-ticker-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .rate-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 600;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: 0.78rem;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      background: #22c55e;
+      border-radius: 50%;
+      box-shadow: 0 0 8px #22c55e;
+      animation: pulse 1.8s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(1.2); }
+    }
+
+    .rates-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      align-items: center;
+    }
+
+    .rate-item span {
+      color: var(--text-secondary);
+      margin-right: 4px;
+    }
+
+    .rate-item strong {
+      color: #fff;
+      font-weight: 600;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(10, 8, 6, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-gold);
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      color: var(--text-primary);
+    }
+
+    .brand img {
+      width: 48px;
+      height: 48px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 1.5px solid var(--gold);
+      box-shadow: 0 0 15px rgba(212, 175, 55, 0.25);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-family: 'Cinzel', serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      letter-spacing: 0.1em;
+    }
+
+    .brand-sub {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--gold);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.25s;
+    }
+
+    nav a:hover {
+      color: var(--gold-light);
+    }
+
+    .nav-cta {
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+      color: #0A0806 !important;
+      padding: 10px 20px;
+      border-radius: 50px;
+      font-weight: 700 !important;
+      font-size: 0.85rem !important;
+      box-shadow: 0 4px 16px rgba(212, 175, 55, 0.25);
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      padding: 72px 20px 85px;
+      background:
+        linear-gradient(to right, rgba(10, 8, 6, 0.94) 0%, rgba(10, 8, 6, 0.84) 55%, rgba(10, 8, 6, 0.78) 100%),
+        url('https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      border-bottom: 1px solid var(--border-gold);
+    }
+
+    .hero-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 46px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      color: var(--gold);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 4.2vw, 3.5rem);
+      line-height: 1.15;
+      color: var(--text-primary);
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .hero p {
+      color: var(--text-secondary);
+      font-size: 1.05rem;
+      max-width: 560px;
+      margin-bottom: 32px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 38px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+      color: #0A0806;
+      padding: 14px 28px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 8px 24px rgba(212, 175, 55, 0.28);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(212, 175, 55, 0.38);
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      padding: 14px 28px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      background: rgba(10, 8, 6, 0.45);
+      transition: background 0.25s, color 0.25s;
+    }
+
+    .btn-outline:hover {
+      background: rgba(212, 175, 55, 0.16);
+    }
+
+    .trust-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border-gold);
+    }
+
+    .trust-item strong {
+      display: block;
+      font-family: 'Cinzel', serif;
+      font-size: 1.1rem;
+      color: var(--gold-light);
+    }
+
+    .trust-item span {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
+
+    /* Hero Showcase & Live Board Card */
+    .hero-card {
+      background: linear-gradient(165deg, rgba(27, 21, 14, 0.96) 0%, rgba(14, 11, 8, 0.98) 100%);
+      border: 1px solid var(--border-gold);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+      position: relative;
+    }
+
+    .hero-showcase-banner {
+      position: relative;
+      height: 195px;
+      background: url('https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=80') center/cover no-repeat;
+    }
+
+    .hero-showcase-banner::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom, rgba(10, 8, 6, 0.2) 0%, rgba(18, 14, 10, 1) 100%);
+    }
+
+    .hero-card-body {
+      padding: 0 28px 30px;
+      text-align: center;
+      position: relative;
+      margin-top: -54px;
+    }
+
+    .hero-logo-wrap {
+      width: 108px;
+      height: 108px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      padding: 5px;
+      background: linear-gradient(135deg, var(--gold), #2C2214, var(--gold));
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.65);
+    }
+
+    .hero-logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      display: block;
+    }
+
+    .hero-card h3 {
+      color: var(--gold-light);
+      font-size: 1.3rem;
+      margin-bottom: 4px;
+    }
+
+    .hero-card .tagline {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.15rem;
+      color: var(--gold);
+      margin-bottom: 18px;
+    }
+
+    .rate-box-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-gold);
+      border-radius: 16px;
+      padding: 16px 18px;
+      text-align: left;
+    }
+
+    .rate-box-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      font-size: 0.76rem;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .rate-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.12);
+      font-size: 0.92rem;
+    }
+
+    .rate-row:last-child {
+      border-bottom: none;
+    }
+
+    .rate-row span {
+      color: var(--text-secondary);
+    }
+
+    .rate-row strong {
+      color: var(--text-primary);
+    }
+
+    /* Sections */
+    section {
+      padding: 85px 20px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 54px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+      color: var(--gold-light);
+      margin-bottom: 12px;
+    }
+
+    .section-head p {
+      color: var(--text-secondary);
+      font-size: 1rem;
+    }
+
+    /* Collections Grid with Rich Photos */
+    .collections-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+      gap: 24px;
+    }
+
+    .collection-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      border-radius: 20px;
+      overflow: hidden;
+      transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .collection-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--gold);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+    }
+
+    .collection-img-wrap {
+      position: relative;
+      height: 220px;
+      overflow: hidden;
+    }
+
+    .collection-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+
+    .collection-card:hover .collection-img-wrap img {
+      transform: scale(1.06);
+    }
+
+    .collection-img-wrap::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(20, 16, 12, 0.9) 0%, transparent 55%);
+    }
+
+    .card-tag {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      z-index: 2;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--gold-light);
+      background: rgba(10, 8, 6, 0.82);
+      border: 1px solid var(--border-gold);
+      backdrop-filter: blur(6px);
+      padding: 5px 12px;
+      border-radius: 50px;
+    }
+
+    .collection-content {
+      padding: 22px 24px 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+    }
+
+    .collection-card h3 {
+      font-size: 1.25rem;
+      color: var(--text-primary);
+      margin-bottom: 10px;
+    }
+
+    .collection-card p {
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+      margin-bottom: 20px;
+    }
+
+    .card-link {
+      color: var(--gold-light);
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .card-link:hover {
+      color: var(--gold);
+    }
+
+    /* Bridal & Custom Banner */
+    .bridal-section {
+      background: linear-gradient(135deg, #17120B 0%, #0D0A07 100%);
+      border-top: 1px solid var(--border-gold);
+      border-bottom: 1px solid var(--border-gold);
+    }
+
+    .bridal-box {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+      background: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      border-radius: 24px;
+      padding: 44px;
+    }
+
+    .bridal-box h2 {
+      font-size: clamp(1.7rem, 3vw, 2.3rem);
+      color: var(--gold-light);
+      margin-bottom: 14px;
+    }
+
+    .bridal-box p {
+      color: var(--text-secondary);
+      margin-bottom: 24px;
+    }
+
+    .feature-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .pill {
+      border: 1px solid var(--border-gold);
+      padding: 7px 14px;
+      border-radius: 50px;
+      font-size: 0.82rem;
+      color: var(--gold-light);
+      background: rgba(212, 175, 55, 0.05);
+    }
+
+    .bridal-visual {
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid var(--border-gold);
+      margin-bottom: 18px;
+      height: 210px;
+    }
+
+    .bridal-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .promise-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .promise-item {
+      background: var(--bg-elevated);
+      border: 1px solid rgba(212, 175, 55, 0.16);
+      padding: 16px 18px;
+      border-radius: 14px;
+    }
+
+    .promise-item strong {
+      display: block;
+      color: var(--gold-light);
+      font-size: 0.98rem;
+      margin-bottom: 4px;
+    }
+
+    .promise-item span {
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+    }
+
+    /* Why Us */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 22px;
+    }
+
+    .why-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      border-radius: 18px;
+      padding: 28px 22px;
+    }
+
+    .why-num {
+      font-family: 'Cinzel', serif;
+      font-size: 1.5rem;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .why-card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+      color: var(--text-primary);
+    }
+
+    .why-card p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    /* Showroom & Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+    }
+
+    .contact-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      border-radius: 22px;
+      padding: 34px;
+    }
+
+    .contact-card h3 {
+      color: var(--gold-light);
+      font-size: 1.4rem;
+      margin-bottom: 20px;
+    }
+
+    .info-row {
+      margin-bottom: 18px;
+    }
+
+    .info-label {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      margin-bottom: 4px;
+    }
+
+    .info-val {
+      color: var(--text-primary);
+      font-size: 1rem;
+    }
+
+    .info-val a {
+      color: var(--text-primary);
+      text-decoration: none;
+    }
+
+    .info-val a:hover {
+      color: var(--gold-light);
+    }
+
+    .map-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    /* Inquiry Form */
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      margin-bottom: 6px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-gold);
+      border-radius: 12px;
+      padding: 12px 14px;
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 0.95rem;
+      outline: none;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--gold);
+    }
+
+    .btn-whatsapp {
+      width: 100%;
+      background: var(--whatsapp);
+      color: #06210F;
+      border: none;
+      padding: 14px 22px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.96rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      transition: transform 0.2s, filter 0.2s;
+    }
+
+    .btn-whatsapp:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.05);
+    }
+
+    /* Floating WhatsApp */
+    .floating-wa {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      background: var(--whatsapp);
+      color: #06210F;
+      padding: 13px 20px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      box-shadow: 0 10px 28px rgba(37, 211, 102, 0.35);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border-gold);
+      padding: 36px 20px;
+      text-align: center;
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+    }
+
+    footer strong {
+      color: var(--gold-light);
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .bridal-box,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      nav {
+        display: none;
+      }
+      .bridal-box {
+        padding: 28px 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Live Rate Strip -->
+  <div class="rate-ticker">
+    <div class="rate-ticker-inner">
+      <div class="rate-badge">
+        <span class="pulse-dot"></span>
+        <span>Today's Indicative Bullion Rates • Patiala</span>
+      </div>
+      <div class="rates-list" id="top-rates">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <img src="431017_2.png" alt="Crown Jewellers Logo" />
+        <div class="brand-text">
+          <span class="brand-name">CROWN JEWELLERS</span>
+          <span class="brand-sub">Patiala • Fine Gold & Diamonds</span>
+        </div>
+      </a>
+      <nav>
+        <a href="#collections">Collections</a>
+        <a href="#bridal">Bridal Studio</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#visit">Visit Showroom</a>
+        <a href="https://wa.me/917696962811?text=Hello%20Crown%20Jewellers%2C%20I%20would%20like%20to%20inquire%20about%20your%20jewellery%20collections." target="_blank" rel="noopener" class="nav-cta">WhatsApp Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">BIS Hallmarked • 100% Transparency</span>
+        <h1>Timeless Craftsmanship in <span>Pure Gold & Diamonds</span></h1>
+        <p>
+          Discover heirloom bridal sets, lightweight daily-wear gold, certified diamond solitaires, and pure silver articles crafted with generations of trust in Old Bishan Nagar, Patiala.
+        </p>
+        <div class="hero-actions">
+          <a href="#collections" class="btn-primary">Explore Collections</a>
+          <a href="https://maps.app.goo.gl/tL2DtxLEwb2QwomVA" target="_blank" rel="noopener" class="btn-outline">📍 Open Exact Map Location</a>
+        </div>
+        <div class="trust-strip">
+          <div class="trust-item">
+            <strong>100% HUID</strong>
+            <span>BIS Hallmarked Gold</span>
+          </div>
+          <div class="trust-item">
+            <strong>Best Value</strong>
+            <span>Old Gold Exchange</span>
+          </div>
+          <div class="trust-item">
+            <strong>Custom Made</strong>
+            <span>Bespoke Bridal Orders</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-showcase-banner"></div>
+        <div class="hero-card-body">
+          <div class="hero-logo-wrap">
+            <img src="431017_2.png" alt="Crown Jewellers Emblem" />
+          </div>
+          <h3>CROWN JEWELLERS</h3>
+          <div class="tagline">Purity You Can Wear With Pride</div>
+          <div class="rate-box-card">
+            <div class="rate-box-header">
+              <span>Today's Gold & Silver Board</span>
+              <span id="rate-date">Updated Today</span>
+            </div>
+            <div id="card-rates">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collections -->
+  <section id="collections">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Curated For Every Occasion</span>
+        <h2>Signature Collections</h2>
+        <p>From grand Punjabi bridal trousseau to modern everyday elegance, every piece is hallmarked and finished to perfection.</p>
+      </div>
+
+      <div class="collections-grid">
+        <div class="collection-card">
+          <div class="collection-img-wrap">
+            <span class="card-tag">22K • 20K • 18K HUID</span>
+            <img src="https://images.unsplash.com/photo-1601121141799-c70a18722766?auto=format&fit=crop&w=800&q=80" alt="Heritage and Bridal Gold Jewellery" />
+          </div>
+          <div class="collection-content">
+            <div>
+              <h3>Heritage & Bridal Gold</h3>
+              <p>Intricate bridal chokers, rani haars, jhumkas, and traditional Punjabi kadas designed to make wedding celebrations unforgettable.</p>
+            </div>
+            <a href="https://wa.me/917696962811?text=Hello%20Crown%20Jewellers%2C%20please%20share%20latest%20Bridal%20Gold%20designs." target="_blank" rel="noopener" class="card-link">Request Designs on WhatsApp →</a>
+          </div>
+        </div>
+
+        <div class="collection-card">
+          <div class="collection-img-wrap">
+            <span class="card-tag">Certified Diamonds</span>
+            <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=80" alt="Diamond Jewellery Collection" />
+          </div>
+          <div class="collection-content">
+            <div>
+              <h3>Diamond Jewellery</h3>
+              <p>Elegant diamond rings, solitaire tops, tennis bracelets, and modern necklaces crafted in 18K hallmarked gold.</p>
+            </div>
+            <a href="https://wa.me/917696962811?text=Hello%20Crown%20Jewellers%2C%20I%20want%20to%20see%20Diamond%20Jewellery%20designs." target="_blank" rel="noopener" class="card-link">Inquire Diamond Range →</a>
+          </div>
+        </div>
+
+        <div class="collection-card">
+          <div class="collection-img-wrap">
+            <span class="card-tag">Daily & Office Wear</span>
+            <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=80" alt="Lightweight Gold Jewellery" />
+          </div>
+          <div class="collection-content">
+            <div>
+              <h3>Lightweight Gold</h3>
+              <p>Delicate chains, pendants, bracelets, and trendy earrings engineered for effortless comfort and everyday shine.</p>
+            </div>
+            <a href="https://wa.me/917696962811?text=Hello%20Crown%20Jewellers%2C%20please%20share%20lightweight%20daily-wear%20gold%20options." target="_blank" rel="noopener" class="card-link">View Daily Wear →</a>
+          </div>
+        </div>
+
+        <div class="collection-card">
+          <div class="collection-img-wrap">
+            <span class="card-tag">925 Sterling & Pure Silver</span>
+            <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=800&q=80" alt="Silver and Gifting Collection" />
+          </div>
+          <div class="collection-content">
+            <div>
+              <h3>Silver & Gifting</h3>
+              <p>Pure silver coins, pooja articles, baby gift sets, payals, and hallmarked 925 sterling silver jewellery for auspicious occasions.</p>
+            </div>
+            <a href="https://wa.me/917696962811?text=Hello%20Crown%20Jewellers%2C%20I%20would%20like%20to%20inquire%20about%20Silver%20items%20and%20coins." target="_blank" rel="noopener" class="card-link">Explore Silver Collection →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bridal & Custom Studio -->
+  <section id="bridal" class="bridal-section">
+    <div class="container">
+      <div class="bridal-box">
+        <div>
+          <span class="eyebrow">Bespoke Craftsmanship</span>
+          <h2>Custom Bridal & Family Orders</h2>
+          <p>Have a dream design in mind? Bring a photo or sketch to our showroom, and our master karigars will craft it in your exact weight, purity, and budget.</p>
+          <div class="feature-pills">
+            <span class="pill">Custom Weight & Budget</span>
+            <span class="pill">Old Gold Exchange</span>
+            <span class="pill">Transparent Billing</span>
+            <span class="pill">On-Time Wedding Delivery</span>
+          </div>
+          <a href="https://wa.me/917696962811?text=Hello%20Crown%20Jewellers%2C%20I%20want%20to%20discuss%20a%20custom%20jewellery%20order." target="_blank" rel="noopener" class="btn-primary">Book a Custom Consultation</a>
+        </div>
+
+        <div>
+          <div class="bridal-visual">
+            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=80" alt="Custom Bridal Gold Craftsmanship" />
+          </div>
+          <div class="promise-list">
+            <div class="promise-item">
+              <strong>BIS HUID Verification</strong>
+              <span>Every gold ornament carries an official 6-digit HUID code verifiable on the BIS Care App.</span>
+            </div>
+            <div class="promise-item">
+              <strong>Transparent Making & Net Weight</strong>
+              <span>Clear itemized breakdown of stone weight, net gold weight, and making charges before you buy.</span>
+            </div>
+            <div class="promise-item">
+              <strong>Highest Old Gold Value</strong>
+              <span>Upgrade your old family jewellery with fair, transparent purity testing right in front of you.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="why-us">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">The Crown Standard</span>
+        <h2>Why Families Trust Crown Jewellers</h2>
+        <p>Built on honesty, precision craftsmanship, and warm personal service in the heart of Patiala.</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-num">01</div>
+          <h3>Certified Purity</h3>
+          <p>Strict adherence to BIS hallmarking standards across 22K, 20K, and 18K jewellery.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-num">02</div>
+          <h3>Fair & Honest Pricing</h3>
+          <p>Competitive Patiala bullion rates with zero hidden deductions or surprise charges.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-num">03</div>
+          <h3>Latest Designs</h3>
+          <p>Fresh arrivals blending royal Punjabi heritage with contemporary minimalist aesthetics.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-num">04</div>
+          <h3>Lifetime Support</h3>
+          <p>Complimentary ultrasonic cleaning, polishing, and lifetime exchange support for our patrons.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visit Showroom & Quick Inquiry -->
+  <section id="visit">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">We Welcome You</span>
+        <h2>Visit Our Patiala Showroom</h2>
+        <p>Drop by for a personal viewing or send us a quick WhatsApp message for today's live rates and designs.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Showroom Details</h3>
+          <div class="info-row">
+            <div class="info-label">Address</div>
+            <div class="info-val">#421-C, Street No. 11, Old Bishan Nagar, Patiala, Punjab 147001</div>
+          </div>
+          <div class="info-row">
+            <div class="info-label">Call / WhatsApp</div>
+            <div class="info-val"><a href="tel:+917696962811">+91 76969 62811</a></div>
+          </div>
+          <div class="info-row">
+            <div class="info-label">Showroom Hours</div>
+            <div class="info-val">Monday – Sunday: 10:30 AM – 8:30 PM</div>
+          </div>
+          <div class="map-actions">
+            <a href="https://maps.app.goo.gl/tL2DtxLEwb2QwomVA" target="_blank" rel="noopener" class="btn-primary">📍 Open in Google Maps</a>
+            <a href="tel:+917696962811" class="btn-outline">📞 Call Showroom</a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <h3>Quick WhatsApp Inquiry</h3>
+          <form onsubmit="sendWhatsAppInquiry(event)">
+            <div class="form-group">
+              <label for="cust-name">Your Name</label>
+              <input type="text" id="cust-name" placeholder="Enter your name" required />
+            </div>
+            <div class="form-group">
+              <label for="interest">Interested In</label>
+              <select id="interest">
+                <option value="Bridal Gold Jewellery">Bridal Gold Jewellery</option>
+                <option value="22K / 18K Gold Ornaments">22K / 18K Gold Ornaments</option>
+                <option value="Diamond Jewellery">Diamond Jewellery</option>
+                <option value="Silver Jewellery / Coins">Silver Jewellery / Coins</option>
+                <option value="Old Gold Exchange">Old Gold Exchange</option>
+                <option value="Custom Order">Custom Design Order</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="cust-msg">Message / Approx. Weight or Budget</label>
+              <textarea id="cust-msg" rows="3" placeholder="Tell us what you are looking for..."></textarea>
+            </div>
+            <button type="submit" class="btn-whatsapp">Send Inquiry on WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>CROWN JEWELLERS</strong> • #421-C, Street No. 11, Old Bishan Nagar, Patiala, Punjab</p>
+    <p style="margin-top: 6px; font-size: 0.8rem;">*Indicative bullion rates are subject to market fluctuations and applicable GST & making charges.</p>
+  </footer>
+
+  <a href="https://wa.me/917696962811?text=Hello%20Crown%20Jewellers%2C%20I%20have%20an%20inquiry." target="_blank" rel="noopener" class="floating-wa">
+    💬 WhatsApp
+  </a>
+
+  <script>
+    // ==========================================
+    // DAILY RATES CONFIG (Edit Only These 2 Numbers)
+    // ==========================================
+    const DAILY_RATES = {
+      gold24K_10g: 132400, // 24K Gold rate per 10 grams (INR)
+      silver_1kg: 166070,  // Silver rate per 1 kg (INR)
+      dateLabel: "Updated Today"
+    };
+
+    function formatINR(num) {
+      return "₹" + Math.round(num).toLocaleString("en-IN");
+    }
+
+    function renderRates() {
+      const g24 = DAILY_RATES.gold24K_10g;
+      const g22 = g24 * 0.925; // 92.5%
+      const g20 = g24 * 0.86;  // 86%
+      const g18 = g24 * 0.76;  // 76%
+      const silver = DAILY_RATES.silver_1kg;
+
+      document.getElementById("rate-date").textContent = DAILY_RATES.dateLabel;
+
+      const topRatesHTML = `
+        <div class="rate-item"><span>24K (10g):</span> <strong>${formatINR(g24)}</strong></div>
+        <div class="rate-item"><span>22K (10g):</span> <strong>${formatINR(g22)}</strong></div>
+        <div class="rate-item"><span>20K (10g):</span> <strong>${formatINR(g20)}</strong></div>
+        <div class="rate-item"><span>18K (10g):</span> <strong>${formatINR(g18)}</strong></div>
+        <div class="rate-item"><span>Silver (1kg):</span> <strong>${formatINR(silver)}</strong></div>
+      `;
+      document.getElementById("top-rates").innerHTML = topRatesHTML;
+
+      const cardRatesHTML = `
+        <div class="rate-row"><span>24K Fine Gold (10g)</span><strong>${formatINR(g24)}</strong></div>
+        <div class="rate-row"><span>22K Hallmarked (10g)</span><strong>${formatINR(g22)}</strong></div>
+        <div class="rate-row"><span>20K Hallmarked (10g)</span><strong>${formatINR(g20)}</strong></div>
+        <div class="rate-row"><span>18K Hallmarked (10g)</span><strong>${formatINR(g18)}</strong></div>
+        <div class="rate-row"><span>Pure Silver (1kg)</span><strong>${formatINR(silver)}</strong></div>
+      `;
+      document.getElementById("card-rates").innerHTML = cardRatesHTML;
+    }
+
+    function sendWhatsAppInquiry(e) {
+      e.preventDefault();
+      const name = document.getElementById("cust-name").value.trim();
+      const interest = document.getElementById("interest").value;
+      const msg = document.getElementById("cust-msg").value.trim();
+      const text = `Hello Crown Jewellers,%0A*Name:* ${encodeURIComponent(name)}%0A*Interested In:* ${encodeURIComponent(interest)}%0A*Details:* ${encodeURIComponent(msg || "Please share latest designs and details.")}`;
+      window.open(`https://wa.me/917696962811?text=${text}`, "_blank");
+    }
+
+    renderRates();
+  </script>
+</body>
+</html>
